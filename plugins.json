@@ -86,6 +86,7 @@
             "memory",
             "long-term-memory",
             "local-first",
+            "deterministic",
             "automation"
           ],
           "labels": [
@@ -125,7 +126,9 @@
             "interaction-design",
             "microinteractions",
             "motion",
-            "accessibility"
+            "accessibility",
+            "offline",
+            "mit"
           ],
           "labels": [
             "agent-tools",
