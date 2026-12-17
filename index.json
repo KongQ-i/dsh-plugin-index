@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "title": {
+    "en": "KongQ-i DSH Plugins",
+    "zh": "KongQ-i 的 DSH 插件"
+  },
+  "description": {
+    "en": "Git-pinned DeepSeek Harness plugins by KongQ-i. Each new release is added here automatically so DSH can offer one-click updates.",
+    "zh": "KongQ-i 维护的 DeepSeek Harness 插件；新版本会自动写入此索引，DSH 插件页可直接提示并安装更新。"
+  },
+  "metadata": {
+    "categories": {
+      "memory": {
+        "title": {
+          "en": "Memory",
+          "zh": "记忆"
+        }
+      },
+      "ui-kit": {
+        "title": {
+          "en": "UI Components",
+          "zh": "界面组件"
+        }
+      }
+    },
+    "labels": {
+      "local-first": {
+        "title": {
+          "en": "Local-first",
+          "zh": "本地优先"
+        }
+      },
+      "deterministic": {
+        "title": {
+          "en": "Deterministic",
+          "zh": "确定性"
+        }
+      },
+      "agent-tools": {
+        "title": {
+          "en": "Agent tools",
+          "zh": "Agent 工具"
+        }
+      },
+      "zero-dependency": {
+        "title": {
+          "en": "Zero dependency",
+          "zh": "零依赖"
+        }
+      },
+      "accessible": {
+        "title": {
+          "en": "Accessibility checked",
+          "zh": "无障碍验收"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-memory",
+      "title": {
+        "en": "dsh-memory — Local long-term memory for DSH",
+        "zh": "dsh-memory · DSH 长期记忆"
+      },
+      "description": {
+        "en": "Local-first long-term memory for DeepSeek Harness. Unlike prompt-only or simple vector memory plugins, recall, reinforcement, decay, capacity, locking and transactions are deterministic code: crash-safe writes, automatic extraction/archiving/consolidation, sensitive-data refusal, backup & restore, and a visual memory dashboard.",
+        "zh": "给 DeepSeek Harness 的本地优先长期记忆。与只靠提示词或简单向量检索的记忆插件不同，召回、强化、衰减、容量、锁与事务都由确定性代码负责：崩溃安全写入、自动提取/归档/整合、敏感信息拒写、备份恢复，以及可视化记忆仪表盘。"
+      },
+      "author": "KongQ-i",
+      "homepage": "https://github.com/KongQ-i/dsh-memory",
+      "repository": {
+        "url": "https://github.com/KongQ-i/dsh-memory"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "memory",
+          "long-term-memory",
+          "local-first",
+          "automation"
+        ],
+        "labels": [
+          "local-first",
+          "deterministic",
+          "agent-tools"
+        ],
+        "sortKeys": {}
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik1lbW9yeSI+CiAgPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTQiIGZpbGw9IiMyYjZjYjAiLz4KICA8ZyBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiPgogICAgPHBhdGggZD0iTTE4IDIzaDI4Ii8+CiAgICA8cGF0aCBkPSJNMTggMzJoMjAiLz4KICAgIDxwYXRoIGQ9Ik0xOCA0MWgyOCIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSI0NCIgY3k9IjMyIiByPSI0LjIiIGZpbGw9IiNmZmZmZmYiLz4KPC9zdmc+",
+      "versions": [
+        {
+          "version": "2.2.3",
+          "publishTimestamp": 1797509755,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KongQ-i/dsh-memory",
+            "commit": "b578c61324cbb53c38a22b445e73221d0e117fb1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/atomic-kit",
+      "title": {
+        "en": "Atomic Kit — Agent-ready UI interaction components",
+        "zh": "Atomic 组件库 · Agent 可调用的 UI 交互组件"
+      },
+      "description": {
+        "en": "187 self-contained UI interaction components for DeepSeek Harness: 133 clean-room rewrites + 54 UI Moments originals (MIT), spanning controls, sliders, inputs, pickers, navigation, overlays, feedback, gestures, loading motion and mechanical simulations. Compared with static snippet collections, every component is a zero-dependency offline HTML with keyboard, reduced-motion and contrast checks, and the built-in atomic_kit tool plus preview panel let agents find, inspect and adapt components before coding.",
+        "zh": "给 DeepSeek Harness 的 187 个自包含 UI 交互组件：133 个干净室重写 + 54 个 UI Moments 原版衍生（MIT），覆盖状态控件、滑块、输入、选择器、导航、浮层、反馈、拖拽手势、加载动效与机械模拟。相比静态代码片段收集，每个组件都是零依赖、可离线双击运行的 HTML，经过键盘、减弱动态与对比度检查；内置 atomic_kit 工具与底栏实时预览，让 Agent 写界面前先查再改写。"
+      },
+      "author": "KongQ-i",
+      "homepage": "https://github.com/KongQ-i/atomic-kit",
+      "repository": {
+        "url": "https://github.com/KongQ-i/atomic-kit"
+      },
+      "metadata": {
+        "category": "ui-kit",
+        "keywords": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "ui-components",
+          "interaction-design",
+          "microinteractions",
+          "motion",
+          "accessibility"
+        ],
+        "labels": [
+          "agent-tools",
+          "zero-dependency",
+          "accessible"
+        ],
+        "sortKeys": {}
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkF0b21pYyBjb21wb25lbnRzIj4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNiIgZmlsbD0iIzE4MTgxYiIvPgogIDxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjE3IiBoZWlnaHQ9IjE3IiByeD0iNCIgZmlsbD0iI2ZhZmFmYSIvPgogIDxyZWN0IHg9IjM1IiB5PSIxMiIgd2lkdGg9IjE3IiBoZWlnaHQ9IjE3IiByeD0iNCIgZmlsbD0iI2ZhZmFmYSIgb3BhY2l0eT0iLjQ1Ii8+CiAgPHJlY3QgeD0iMTIiIHk9IjM1IiB3aWR0aD0iMTciIGhlaWdodD0iMTciIHJ4PSI0IiBmaWxsPSIjZmFmYWZhIiBvcGFjaXR5PSIuNDUiLz4KICA8cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgcng9IjQiIGZpbGw9IiNmYWZhZmEiLz4KPC9zdmc+Cg==",
+      "versions": [
+        {
+          "version": "1.1.3",
+          "publishTimestamp": 1797509755,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KongQ-i/atomic-kit",
+            "commit": "337428203971118bbe1db275198e691627d82685"
+          }
+        }
+      ]
+    }
+  ]
+}
