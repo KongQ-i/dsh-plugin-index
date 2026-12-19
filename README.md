@@ -26,7 +26,7 @@
 
 ## 插件仓库
 
-- [KongQ-i/dsh-memory](https://github.com/KongQ-i/dsh-memory) — MIT，Release `v2.3.0`。
+- [KongQ-i/dsh-memory](https://github.com/KongQ-i/dsh-memory) — MIT，Release `v2.5.0`（记忆页面内更新横幅）。
 - [KongQ-i/atomic-kit](https://github.com/KongQ-i/atomic-kit) — MIT，Release `v1.1.3`（含 UI Moments 上游许可说明）。
 
 两个仓库的简介、安装方式、优势与限制都在各自 README。发布新版本时只需在插件仓库修改 `package.json` 的版本号并推送到 `main`；本索引的 `scripts/update-index.mjs` 会读取最新提交和版本，把新条目写入 `index.json`，不改动历史版本。
