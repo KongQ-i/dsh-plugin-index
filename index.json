@@ -94,6 +94,15 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik1lbW9yeSI+CiAgPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTQiIGZpbGw9IiMyYjZjYjAiLz4KICA8ZyBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiPgogICAgPHBhdGggZD0iTTE4IDIzaDI4Ii8+CiAgICA8cGF0aCBkPSJNMTggMzJoMjAiLz4KICAgIDxwYXRoIGQ9Ik0xOCA0MWgyOCIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSI0NCIgY3k9IjMyIiByPSI0LjIiIGZpbGw9IiNmZmZmZmYiLz4KPC9zdmc+",
       "versions": [
         {
+          "version": "2.3.0",
+          "publishTimestamp": 1797657748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KongQ-i/dsh-memory",
+            "commit": "daa9ac3b716c477810741546b73c89e338be67f0"
+          }
+        },
+        {
           "version": "2.2.3",
           "publishTimestamp": 1797509755,
           "source": {
