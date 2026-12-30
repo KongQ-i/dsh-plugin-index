@@ -214,6 +214,15 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkF0b21pYyBjb21wb25lbnRzIj4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNiIgZmlsbD0iIzE4MTgxYiIvPgogIDxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjE3IiBoZWlnaHQ9IjE3IiByeD0iNCIgZmlsbD0iI2ZhZmFmYSIvPgogIDxyZWN0IHg9IjM1IiB5PSIxMiIgd2lkdGg9IjE3IiBoZWlnaHQ9IjE3IiByeD0iNCIgZmlsbD0iI2ZhZmFmYSIgb3BhY2l0eT0iLjQ1Ii8+CiAgPHJlY3QgeD0iMTIiIHk9IjM1IiB3aWR0aD0iMTciIGhlaWdodD0iMTciIHJ4PSI0IiBmaWxsPSIjZmFmYWZhIiBvcGFjaXR5PSIuNDUiLz4KICA8cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgcng9IjQiIGZpbGw9IiNmYWZhZmEiLz4KPC9zdmc+Cg==",
       "versions": [
         {
+          "version": "1.4.0",
+          "publishTimestamp": 1798619814,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KongQ-i/atomic-kit",
+            "commit": "9ce613bee44ea37a37e53ccf964da9526a8d7a2c"
+          }
+        },
+        {
           "version": "1.3.0",
           "publishTimestamp": 1798548358,
           "source": {
